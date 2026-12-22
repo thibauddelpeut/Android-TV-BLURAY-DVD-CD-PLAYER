@@ -134,3 +134,4 @@ also make the corresponding source available. Third-party components and tradema
 Legal and usage notes are in [`DISCLAIMER.md`](DISCLAIMER.md).
 
 DiscMount is provided without any warranty and is not affiliated with VideoLAN, Google, the DVD Forum, the Blu-ray Disc Association or AACS LA.
+
